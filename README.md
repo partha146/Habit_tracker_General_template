@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Habit Tracker Desktop App
 
 A sleek dark-mode desktop habit tracker built with Python & Tkinter, featuring weighted habits, periodic/weekly schedules, interactive progress & mood graphs, a notes workspace, and a startup motivational quote splash.
@@ -42,3 +43,7 @@ Open `App Version/Habit Tracker.exe` directly (no Python installation required).
    ```
 
 All progress, habits, schedules, weights, moods, and notes are saved automatically to `habit_data.json`.
+=======
+# Habit_tracker_General_template
+habbit tracker, with multiple functionalities
+>>>>>>> 4d17d771e87b303cb1fe8f8e7f8a59d37eebd408
