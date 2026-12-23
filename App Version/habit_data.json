@@ -1,0 +1,134 @@
+{
+  "habits": [
+    "Wake up before 7am",
+    "Morning Hydration",
+    "Exercise / Workout",
+    "YELLO",
+    "Deep Work / Study (2hrs+)",
+    "Read 20 Pages",
+    "Drink H₂O (2.5L)",
+    "YELLO",
+    "Plan Next Day",
+    "Journal / Gratitude",
+    "Sleep before 11pm",
+    "YELLO",
+    "Clean Desk / Room",
+    "Laundry"
+  ],
+  "records": {
+    "2026-12": {
+      "Wake up before 7am": {
+        "1": true, "2": true, "3": false, "4": true, "5": true,
+        "6": false, "7": true, "8": true, "9": true, "10": true
+      },
+      "Morning Hydration": {
+        "1": true, "2": true, "3": true, "4": true, "5": true,
+        "6": true, "7": true, "8": true, "9": true, "10": true
+      },
+      "Exercise / Workout": {
+        "1": true, "2": false, "3": true, "4": true, "5": false,
+        "6": true, "7": true, "8": false, "9": true, "10": true
+      },
+      "Deep Work / Study (2hrs+)": {
+        "1": true, "2": true, "3": true, "4": false, "5": true,
+        "6": false, "7": true, "8": true, "9": true, "10": true
+      },
+      "Read 20 Pages": {
+        "1": false, "2": true, "3": true, "4": true, "5": false,
+        "6": true, "7": true, "8": true, "9": false, "10": true
+      },
+      "Drink H₂O (2.5L)": {
+        "1": true, "2": true, "3": false, "4": true, "5": true,
+        "6": true, "7": false, "8": true, "9": true, "10": true
+      },
+      "Plan Next Day": {
+        "1": true, "2": true, "3": true, "4": true, "5": false,
+        "6": true, "7": true, "8": true, "9": true, "10": false
+      },
+      "Journal / Gratitude": {
+        "1": false, "2": true, "3": false, "4": true, "5": true,
+        "6": false, "7": true, "8": true, "9": true, "10": true
+      },
+      "Sleep before 11pm": {
+        "1": true, "2": false, "3": true, "4": false, "5": true,
+        "6": false, "7": true, "8": true, "9": true, "10": true
+      },
+      "Clean Desk / Room": {
+        "5": true, "6": true
+      },
+      "Laundry": {
+        "1": true, "4": true, "7": false, "10": true
+      }
+    }
+  },
+  "goal": "Being Productive",
+  "moods": {
+    "2026-12": {
+      "1": "Good 😊",
+      "2": "Normal 😐",
+      "3": "Normal 😐",
+      "4": "Stressed 😤",
+      "5": "Normal 😐",
+      "6": "Good 😊",
+      "7": "Awesome 🤩",
+      "8": "Good 😊",
+      "9": "Good 😊",
+      "10": "Awesome 🤩"
+    }
+  },
+  "bad_habits": [
+    "Junk Food",
+    "Social Media > 2hrs",
+    "Skipped Workout",
+    "Slept Late (12am+)",
+    "Impulse Spending"
+  ],
+  "bad_records": {
+    "2026-12": {
+      "Junk Food": {
+        "2": true, "5": true, "8": false
+      },
+      "Social Media > 2hrs": {
+        "3": true, "4": true, "6": true
+      },
+      "Skipped Workout": {
+        "2": true, "5": true, "8": true
+      },
+      "Slept Late (12am+)": {
+        "2": true, "4": true, "6": true
+      },
+      "Impulse Spending": {
+        "4": true
+      }
+    }
+  },
+  "notes": {
+    "Weekly Goals": "1. Complete 5 workout sessions this week\n2. Finish reading current book (20+ pages/day)\n3. Keep a consistent sleep schedule before 11pm\n4. Zero doomscrolling on weekdays\n",
+    "Quick Tips": "• Type YELLO in '+ Add' to insert a thin divider bar (Morning / Afternoon / Night).\n• Right-click any habit in the sidebar or grid to mark Important (2× weight) or set a Periodic / Weekly schedule.\n• Use Alt+Left / Alt+Right (or mouse Back/Forward side buttons) to cycle between Good Habits, Bad Habits, and Notes.\n• Toggle 'Past: Locked' if you need to fix a misclick from an earlier day.\n"
+  },
+  "habit_weights": {
+    "Wake up before 7am": "imp",
+    "Exercise / Workout": "imp",
+    "Deep Work / Study (2hrs+)": "imp",
+    "Sleep before 11pm": "imp"
+  },
+  "bad_habit_weights": {
+    "Social Media > 2hrs": "imp",
+    "Slept Late (12am+)": "imp"
+  },
+  "habit_schedule": {
+    "Clean Desk / Room": {
+      "type": "weekly",
+      "days": [
+        5,
+        6
+      ]
+    },
+    "Laundry": {
+      "type": "periodic",
+      "every": 3,
+      "start": 1
+    }
+  },
+  "bad_habit_schedule": {}
+}
